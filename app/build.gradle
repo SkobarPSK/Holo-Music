@@ -1,0 +1,31 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.github.skobarpsk.holomusic'
+    compileSdkVersion 33
+    buildToolsVersion '33.0.3'
+
+    defaultConfig {
+        applicationId "com.github.skobarpsk.holomusic"
+        minSdkVersion 16
+        targetSdkVersion 33
+        versionCode 29
+        versionName "1.0.7"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // Никаких сторонних библиотек — только стандартный Android SDK.
+}

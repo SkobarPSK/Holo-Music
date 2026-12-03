@@ -1,0 +1,28 @@
+Política de privacidad de Holo Music
+
+Última actualización: 2026
+
+1. Recopilación de datos
+Holo Music no recopila, almacena ni transmite ningún dato personal. La aplicación no utiliza analítica ni publicidad y no requiere registro ni cuenta.
+
+2. Acceso a los archivos
+La aplicación necesita acceso a los archivos de audio del dispositivo (permisos de lectura de la biblioteca multimedia y, si es necesario, acceso a todos los archivos). Esto se necesita únicamente para encontrar y reproducir música, así como para editar las etiquetas de los archivos a petición tuya. Todas estas operaciones se realizan localmente, en el propio dispositivo; no se envía nada al exterior.
+
+3. Permisos de la aplicación y para qué sirven
+— Acceso a los archivos de audio / biblioteca multimedia: creación de la biblioteca de canciones.
+— Acceso a todos los archivos (Android 11+): trabajo con carpetas fuera de los directorios multimedia estándar (por ejemplo, una tarjeta SD) y edición directa de las etiquetas de los archivos.
+— Servicio en primer plano y Wake Lock: para una reproducción estable en segundo plano con la pantalla apagada o la aplicación minimizada.
+— Mostrar sobre otras aplicaciones: solo para el reproductor de la pantalla de bloqueo, y únicamente si activas esa función en los ajustes.
+— Modificar los ajustes del sistema: solo para la función «Establecer como tono de llamada» y, si lo activas, para acortar temporalmente el tiempo de apagado de pantalla mientras se muestra el reproductor de la pantalla de bloqueo; después se restaura el valor anterior.
+
+4. Almacenamiento de datos
+Los ajustes, favoritos, listas de reproducción y la caché local de la biblioteca se almacenan únicamente en el propio dispositivo (SharedPreferences y una base de datos SQLite local). Al desinstalar la aplicación, estos datos se eliminan con ella.
+
+5. Terceros
+La aplicación no utiliza SDK de terceros ni servicios de analítica o publicidad, y no se conecta a servidores de terceros.
+
+6. Código abierto
+Al ser el código fuente abierto, puedes comprobar por ti mismo la exactitud de esta política: https://github.com/SkobarPSK/Holo-Music
+
+7. Contacto
+Preguntas sobre privacidad: a través de la sección Issues de la página del proyecto en GitHub.

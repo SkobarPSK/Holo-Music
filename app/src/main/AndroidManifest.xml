@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <!-- Запись тегов и удаление файлов через java.io.File на Android 4.1–9.
+         С Android 10 это разрешение ничего не даёт (там scoped storage и
+         requestLegacyExternalStorage), поэтому ограничено API 28. -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <!-- Установка рингтона: на API < 23 выдаётся при установке, на API 23+
+         — через системный экран "Изменение системных настроек". -->
+    <uses-permission
+        android:name="android.permission.WRITE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/AppTheme.Holo.Dark"
+        android:hardwareAccelerated="true"
+        android:requestLegacyExternalStorage="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:label="@string/app_name"
+            android:launchMode="singleTop"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".TrackListActivity"
+            android:label="@string/app_name"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".NowPlayingActivity"
+            android:label="@string/now_playing"
+            android:parentActivityName=".MainActivity"
+            android:launchMode="singleTop" />
+
+        <activity
+            android:name=".SettingsActivity"
+            android:label="@string/settings" />
+
+        <activity
+            android:name=".SettingsInterfaceActivity"
+            android:parentActivityName=".SettingsActivity" />
+
+        <activity
+            android:name=".SettingsLibraryActivity"
+            android:parentActivityName=".SettingsActivity" />
+
+        <activity
+            android:name=".SettingsPlaybackActivity"
+            android:parentActivityName=".SettingsActivity" />
+
+        <activity
+            android:name=".SettingsEqualizerActivity"
+            android:parentActivityName=".SettingsPlaybackActivity" />
+
+        <activity
+            android:name=".SettingsAboutActivity"
+            android:parentActivityName=".SettingsActivity" />
+
+        <activity
+            android:name=".LegalDocumentActivity"
+            android:parentActivityName=".SettingsAboutActivity" />
+
+        <activity
+            android:name=".FolderBrowserActivity"
+            android:label="@string/add_folder"
+            android:parentActivityName=".SettingsLibraryActivity" />
+
+        <activity
+            android:name=".PlaylistDetailActivity"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".PlaylistTrackPickerActivity"
+            android:parentActivityName=".PlaylistDetailActivity" />
+
+        <service
+            android:name=".PlayerService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+
+        <!--
+            Принимает ACTION_MEDIA_BUTTON (кнопки гарнитуры/блютуза) на API 16–20,
+            где MediaSession недоступна. На API 21+ система предпочитает активную
+            MediaSession и этот ресивер получает событие только если сессии нет —
+            то есть он корректно сосуществует с нашим MediaSession.
+        -->
+        <receiver
+            android:name=".MediaButtonReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_BUTTON" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Плеер поверх экрана блокировки (запускается из PlayerService). -->
+        <activity
+            android:name=".LockScreenActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:showWhenLocked="true"
+            android:taskAffinity=""
+            android:theme="@style/AppTheme.Holo.Dark.Lock" />
+
+    </application>
+</manifest>

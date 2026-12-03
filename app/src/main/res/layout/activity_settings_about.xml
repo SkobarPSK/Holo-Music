@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_holo_dark_gradient"
+    android:padding="18dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textColor="@color/holo_blue"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/text_version"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:text="@string/about_body"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/divider_grey"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/text_github_link"
+        style="@style/HoloActionButton"
+        android:text="@string/github_link_label" />
+
+    <TextView
+        android:id="@+id/text_terms_of_use"
+        style="@style/HoloActionButton"
+        android:layout_marginTop="10dp"
+        android:text="@string/terms_of_use" />
+
+    <TextView
+        android:id="@+id/text_privacy_policy"
+        style="@style/HoloActionButton"
+        android:layout_marginTop="10dp"
+        android:text="@string/privacy_policy" />
+
+</LinearLayout>

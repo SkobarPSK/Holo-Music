@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Точная копия фона оригинальной тёмной Holo-темы из AOSP
+     (framework-res/drawable/background_holo_dark.xml, начиная с Android 4.2).
+     Простой shape/gradient — работает на любом API, вплоть до 1. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:startColor="#ff000000"
+        android:endColor="#ff272d33"
+        android:angle="270" />
+</shape>

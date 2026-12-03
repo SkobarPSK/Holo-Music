@@ -1,0 +1,23 @@
+Warunki korzystania z Holo Music
+
+Ostatnia aktualizacja: 2026
+
+1. Postanowienia ogólne
+Holo Music to bezpłatna aplikacja o otwartym kodzie źródłowym do odtwarzania plików audio zapisanych na Twoim urządzeniu. Korzystając z aplikacji, akceptujesz niniejsze warunki.
+
+2. Co robi aplikacja
+Holo Music skanuje bibliotekę multimediów urządzenia (lub wybrane przez Ciebie foldery) i pozwala odtwarzać znalezione pliki audio, tworzyć playlisty, edytować tagi plików MP3 oraz konfigurować korektor. Wszystkie operacje są wykonywane lokalnie, na samym urządzeniu.
+
+3. Odpowiedzialność
+Aplikacja jest udostępniana w stanie „takim, jaki jest”, bez żadnych gwarancji. Autor nie ponosi odpowiedzialności za ewentualną utratę danych, uszkodzenie plików ani inne szkody powstałe w wyniku korzystania z aplikacji, w tym z funkcji edycji tagów, która bezpośrednio zmienia zawartość Twoich plików. Zaleca się tworzenie kopii zapasowych ważnych plików.
+
+4. Otwarty kod źródłowy
+Kod źródłowy aplikacji jest dostępny na GitHubie:
+https://github.com/SkobarPSK/Holo-Music
+Możesz go analizować, tworzyć forki i proponować zmiany zgodnie z licencją podaną w repozytorium.
+
+5. Zmiany warunków
+Warunki korzystania mogą być aktualizowane wraz z nowymi wersjami aplikacji. Aktualna wersja jest zawsze dostępna w sekcji „O aplikacji”.
+
+6. Kontakt
+Pytania i sugestie — poprzez sekcję Issues na stronie projektu na GitHubie.

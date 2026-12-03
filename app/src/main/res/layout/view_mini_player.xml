@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mini_player_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/actionbar_grey"
+    android:clickable="true"
+    android:focusable="true"
+    android:visibility="gone">
+
+    <!-- Тонкая полоска сверху — одновременно граница, отделяющая мини-плеер
+         от контента списка (иначе на тёмном фоне он слабо отличим, особенно
+         при низкой яркости), и индикатор прогресса воспроизведения. Обычный
+         ProgressBar, не SeekBar — перемотки тут намеренно нет. -->
+    <ProgressBar
+        android:id="@+id/mini_progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:max="1000"
+        android:progressDrawable="@drawable/mini_progress_drawable"
+        android:indeterminate="false" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="53dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingLeft="10dp"
+        android:paddingRight="6dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingLeft="4dp">
+
+            <TextView
+                android:id="@+id/mini_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:singleLine="true"
+                android:ellipsize="end" />
+
+            <TextView
+                android:id="@+id/mini_artist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp"
+                android:singleLine="true"
+                android:ellipsize="end" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/mini_btn_like"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/list_selector_holo"
+            android:contentDescription="@null"
+            android:padding="10dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_heart_outline" />
+
+        <ImageButton
+            android:id="@+id/mini_btn_previous"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:padding="7dp"
+            android:background="@drawable/list_selector_holo"
+            android:src="@drawable/ic_media_previous"
+            android:scaleType="fitCenter" />
+
+        <ImageButton
+            android:id="@+id/mini_btn_play_pause"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:padding="7dp"
+            android:background="@drawable/list_selector_holo"
+            android:src="@drawable/ic_media_play"
+            android:scaleType="fitCenter" />
+
+        <ImageButton
+            android:id="@+id/mini_btn_next"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:padding="7dp"
+            android:background="@drawable/list_selector_holo"
+            android:src="@drawable/ic_media_next"
+            android:scaleType="fitCenter" />
+
+        <ImageButton
+            android:id="@+id/mini_btn_stop"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:padding="7dp"
+            android:background="@drawable/list_selector_holo"
+            android:src="@drawable/ic_close"
+            android:scaleType="fitCenter" />
+
+    </LinearLayout>
+
+</LinearLayout>

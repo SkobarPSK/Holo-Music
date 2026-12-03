@@ -1,0 +1,28 @@
+Polityka prywatności Holo Music
+
+Ostatnia aktualizacja: 2026
+
+1. Gromadzenie danych
+Holo Music nie gromadzi, nie przechowuje ani nie przekazuje żadnych danych osobowych. Aplikacja nie korzysta z analityki ani reklam i nie wymaga rejestracji ani konta.
+
+2. Dostęp do plików
+Aplikacja wymaga dostępu do plików audio na urządzeniu (uprawnienia do odczytu biblioteki multimediów oraz, w razie potrzeby, dostęp do wszystkich plików) — jest to potrzebne wyłącznie do wyszukiwania i odtwarzania muzyki oraz edycji tagów plików na Twoje żądanie. Wszystkie te operacje są wykonywane lokalnie, na samym urządzeniu; nic nie jest wysyłane poza nie.
+
+3. Uprawnienia aplikacji i do czego służą
+— Dostęp do plików audio / biblioteki multimediów — budowanie biblioteki utworów.
+— Dostęp do wszystkich plików (Android 11+) — praca z folderami poza standardowymi katalogami multimediów (np. karta SD) i bezpośrednia edycja tagów plików.
+— Usługa pierwszoplanowa i Wake Lock — do stabilnego odtwarzania muzyki w tle, gdy ekran jest wyłączony lub aplikacja zminimalizowana.
+— Wyświetlanie nad innymi aplikacjami — tylko dla odtwarzacza na ekranie blokady i tylko wtedy, gdy sam włączysz tę funkcję w ustawieniach.
+— Zmiana ustawień systemowych — tylko dla funkcji „Ustaw jako dzwonek” oraz, jeśli to włączysz, do tymczasowego skrócenia czasu wygaszania ekranu, gdy widoczny jest odtwarzacz na ekranie blokady; poprzednia wartość jest potem przywracana.
+
+4. Przechowywanie danych
+Ustawienia, ulubione, playlisty i lokalna pamięć podręczna biblioteki są przechowywane wyłącznie na samym urządzeniu (SharedPreferences i lokalna baza SQLite). Po odinstalowaniu aplikacji dane te są usuwane razem z nią.
+
+5. Podmioty trzecie
+Aplikacja nie korzysta z zewnętrznych SDK, usług analitycznych ani reklamowych i nie łączy się z serwerami podmiotów trzecich.
+
+6. Otwarty kod źródłowy
+Ponieważ kod źródłowy jest otwarty, możesz samodzielnie zweryfikować zgodność tej polityki: https://github.com/SkobarPSK/Holo-Music
+
+7. Kontakt
+Pytania dotyczące prywatności — poprzez sekcję Issues na stronie projektu na GitHubie.

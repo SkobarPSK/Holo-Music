@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Не связаны ни с каким layout-элементом — используются только как
+         ключи для View.setTag(int, Object), чтобы разные данные на одной
+         вьюхе (например, id песни и отложенный Runnable) не перезаписывали
+         друг друга через обычный setTag(Object). -->
+    <item name="tag_pending_art_load" type="id" />
+</resources>

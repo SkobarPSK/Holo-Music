@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Глянцевая синяя кнопка (play/pause) — радиальный градиент со смещённым
+     вверх-влево центром сам по себе даёт эффект блика на "сфере", без
+     отдельных слоёв под блик. Масштабируется на любой размер кнопки —
+     все смещения в долях (centerX/Y, gradientRadius), не в dp. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="75%"
+                android:centerX="0.35"
+                android:centerY="0.28"
+                android:startColor="#9FE0FA"
+                android:centerColor="@color/holo_blue"
+                android:endColor="@color/holo_blue_dark" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <stroke android:width="1dp" android:color="#59FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

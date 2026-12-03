@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Гамбургер: три толстые полосы 24dp x 3dp в области 32dp. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent" />
+            <size android:width="32dp" android:height="32dp" />
+        </shape>
+    </item>
+    <item android:gravity="center_horizontal|top" android:top="8dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+            <size android:width="24dp" android:height="3dp" />
+        </shape>
+    </item>
+    <item android:gravity="center_horizontal|top" android:top="14.5dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+            <size android:width="24dp" android:height="3dp" />
+        </shape>
+    </item>
+    <item android:gravity="center_horizontal|top" android:top="21dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+            <size android:width="24dp" android:height="3dp" />
+        </shape>
+    </item>
+</layer-list>

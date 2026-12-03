@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Тонкая полоска сверху мини-плеера: одновременно служит границей,
+     отделяющей его от контента списка (серый градиент), и показывает
+     прогресс воспроизведения (синяя заливка) — без возможности перемотки,
+     обычный ProgressBar её и не даёт. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape>
+            <gradient
+                android:angle="0"
+                android:startColor="#4A4A4A"
+                android:endColor="#1C1C1C" />
+        </shape>
+    </item>
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape>
+                <solid android:color="@color/holo_blue" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

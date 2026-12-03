@@ -1,0 +1,28 @@
+Holo Music Privacy Policy
+
+Last updated: 2026
+
+1. Data collection
+Holo Music does not collect, store or transmit any personal data. The app does not use analytics or advertising and does not require registration or an account.
+
+2. File access
+The app needs access to the audio files on your device (permissions to read the media library and, if necessary, access to all files). This is needed solely to find and play music and to edit file tags at your request. All these operations are performed locally, on the device itself; nothing is sent outside of it.
+
+3. App permissions and why they are needed
+— Access to audio files / media library: building the track library.
+— Access to all files (Android 11+): working with folders outside the standard media directories (for example, an SD card) and editing file tags directly.
+— Foreground service and Wake Lock: for stable background playback while the screen is off or the app is minimized.
+— Display over other apps: only for the player on the lock screen, and only if you turn that feature on in the settings.
+— Modify system settings: only for the "Set as ringtone" feature and, if you turn it on, for temporarily shortening the screen timeout while the lock screen player is shown; the previous value is restored afterwards.
+
+4. Data storage
+Settings, favorites, playlists and the local library cache are stored only on the device itself (SharedPreferences and a local SQLite database). When you uninstall the app, this data is deleted along with it.
+
+5. Third parties
+The app does not use third-party SDKs, analytics or advertising services, and does not connect to third-party servers.
+
+6. Open source
+Because the source code is open, you can verify the accuracy of this policy yourself: https://github.com/SkobarPSK/Holo-Music
+
+7. Contact
+Privacy questions: via the Issues section of the project page on GitHub.

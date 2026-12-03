@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Прямоугольная кнопка в духе классического Holo: лёгкий вертикальный
+     градиент (чуть светлее сверху) + тонкая окантовка, скруглённые углы.
+     Для явных действий в настройках — вместо простого синего текста. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="3dp" />
+    <stroke android:width="1dp" android:color="@color/holo_blue" />
+    <gradient
+        android:type="linear"
+        android:angle="90"
+        android:startColor="#332F3438"
+        android:endColor="#1A1E2124" />
+</shape>

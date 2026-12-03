@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Вариант "повтор одного трека" — та же иконка повтора, плюс бейдж в правом
+  нижнем углу. Угол — надёжное место при любой форме базовой иконки (у новой
+  растровой иконки из двух дуг нет предсказуемого пустого места в центре).
+
+  Раньше бейдж был точкой 6dp — почти не видно. Цветом его не выделить:
+  ImageView.setColorFilter() красит весь drawable целиком в один акцентный
+  цвет (включая этот бейдж), так что при активном состоянии он всё равно
+  сливается по цвету с самой иконкой — единственный надёжный способ
+  выделить его — заметно увеличить размер. Плюс тонкая тёмная обводка для
+  дополнительного контура на светлом фоне.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/ic_repeat" />
+    <item android:gravity="bottom|right" android:width="13dp" android:height="13dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/text_primary" />
+            <stroke android:width="1dp" android:color="@color/bg_black" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,23 @@
+Holo Music Terms of Use
+
+Last updated: 2026
+
+1. General
+Holo Music is a free, open-source application for playing audio files stored on your device. By using the app, you agree to these terms.
+
+2. What the app does
+Holo Music scans your device's media library (or the folders you choose) and lets you play the audio files it finds, create playlists, edit the tags of MP3 files and adjust the equalizer. All operations are performed locally, on the device itself.
+
+3. Liability
+The app is provided "as is", without any warranty. The author is not liable for any data loss, file corruption or other damage resulting from the use of the app, including the use of the tag editing feature, which modifies the contents of your files directly. Keeping backups of important files is recommended.
+
+4. Open source
+The app's source code is available on GitHub:
+https://github.com/SkobarPSK/Holo-Music
+You may study it, fork it and propose changes in accordance with the license stated in the repository.
+
+5. Changes to the terms
+The terms of use may be updated together with new versions of the app. The current version is always available in the "About" section.
+
+6. Contact
+Questions and suggestions: via the Issues section of the project page on GitHub.
